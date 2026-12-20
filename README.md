@@ -4,7 +4,7 @@
 
 ### Criador de Jailbreak
 
-> Android · Mods · Automação · Terminal no dispositivo
+> Android · Mods · Automação · Linux
 
 ## Sobre mim
 
