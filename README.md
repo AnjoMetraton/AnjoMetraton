@@ -8,7 +8,7 @@
 
 ## Sobre mim
 
-- Criador de **Jailbreak** e ferramentas para Android
+- Criador de **Jailbreak** e ferramentas para Android e Linux
 - Autor do [**Klaus-Terminal**](https://github.com/AnjoMetraton/Klaus-Terminal) — terminal Android completo, com navegador interno, X11 e bridge nativa
 - Foco em autonomia no dispositivo: fuçar, automatizar e destrinchar sistemas
 - Discord: `snaskerx`
