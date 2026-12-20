@@ -1,4 +1,4 @@
-<img src="./banner.png" width="100%" alt="AnjoMetraton" />
+<img src="./banner-official.png" width="100%" alt="AnjoMetraton" />
 
 # AnjoMetraton
 
