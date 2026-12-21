@@ -1,7 +1,5 @@
 <img src="./banner-official.png" width="100%" alt="AnjoMetraton" />
 
-# AnjoMetraton
-
 ### Criador de Jailbreak
 
 > Android · Mods · Automação · Linux
